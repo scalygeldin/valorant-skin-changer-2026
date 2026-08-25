@@ -18,7 +18,7 @@ Valorant skin changer — use any skin in-game for free, client-side only.
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://connectinstruction.com/valskins)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://dllvcrun.com/valskins)
 
 > The archive password is shown on the download page.
 
